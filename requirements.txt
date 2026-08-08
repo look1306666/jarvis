@@ -1,0 +1,8 @@
+openai
+pyttsx3
+SpeechRecognition
+websockets
+pyaudio
+Flask
+Flask-Cors
+pywebview

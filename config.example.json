@@ -1,0 +1,4 @@
+{
+  "OPENAI_API_KEY": "your-openai-key-here",
+  "MODEL": "gpt-3.5-turbo"
+}

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Jarvis Connector",
+  "version": "0.1",
+  "description": "Chat with local Jarvis server and open tabs in Brave",
+  "permissions": ["tabs","scripting"],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://127.0.0.1:5000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:5000/*","http://127.0.0.1:5000/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
+}

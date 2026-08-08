@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.jarvis",
+  "appName": "Jarvis",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

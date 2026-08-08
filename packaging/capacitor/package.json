@@ -1,0 +1,11 @@
+{
+  "name": "jarvis-capacitor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "export-web": "python ../..\\scripts\\export_static.py",
+    "android": "npx cap add android && npx cap open android"
+  },
+  "dependencies": {
+  }
+}

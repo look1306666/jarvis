@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvis — Web UI</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="stage">
+      <div class="glow"></div>
+
+      <div class="hero">
+        <div class="rings" aria-hidden="true">
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+        </div>
+        <div class="hero-avatar" id="heroAvatar">
+          <svg viewBox="0 0 100 100" class="avatar-svg"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6dd3ff"/><stop offset="1" stop-color="#6a5cff"/></linearGradient></defs><circle cx="50" cy="50" r="45" fill="url(#g)"/></svg>
+        </div>
+        <div class="hero-caption" id="heroCaption">Hello, I am Jarvis</div>
+      </div>
+
+      <div class="panel small" aria-hidden="false">
+        <div id="chat" class="chat"></div>
+        <div class="typing" id="typing" hidden>
+          <div class="wave">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="dots">Jarvis is typing<span class="ellipsis">...</span></div>
+        </div>
+        <div class="controls">
+          <input id="input" placeholder="Ask Jarvis..." autocomplete="off" />
+          <button id="send">Send</button>
+          <button id="micBtn" title="Toggle microphone">🎤</button>
+          <label><input type="checkbox" id="voice"> Speak</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fullscreen Short Mode -->
+    <div id="shortMode" class="short-mode" hidden>
+      <canvas id="particleCanvas" class="particle-canvas"></canvas>
+      <div class="short-content">
+        <div class="short-avatar" id="shortAvatar"></div>
+        <div class="short-caption" id="shortCaption">Hello, I am Jarvis</div>
+        <button id="shortClose" class="short-close">✕</button>
+      </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+    <script src="https://unpkg.com/lottie-web@5.10.2/build/player/lottie.min.js"></script>
+    <script>
+      // Basic fallback: ensure mobile-friendly touch behaviors
+      document.addEventListener('touchstart', () => {}, {passive:true})
+    </script>
+  </body>
+</html>
